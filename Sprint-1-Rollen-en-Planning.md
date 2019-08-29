@@ -8,3 +8,4 @@
 
 ## Sprintplanning
 [[images/planning1.png]]
+![](images/planning1.png)
