@@ -4,7 +4,6 @@
 * Team Coach: Casper van Broekhoven
 * Tracker: Tom de Bruin
 * On-site Customer: Ricardo de Deijn & Kevin Krijnsen
-* 
 * Developer: Robin de Jonge
 
 ***
