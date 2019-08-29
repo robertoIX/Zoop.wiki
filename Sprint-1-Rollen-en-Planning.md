@@ -6,6 +6,5 @@
 * On-site Customer: Ricardo de Deijn & Kevin Krijnsen
 * Developer: Robin de Jonge
 
-***
-
 ## Sprintplanning
+[[images/planning1.png]]
