@@ -4,4 +4,4 @@
 * On-site Customer: Kevin Krijnsen & Tom de Bruijn
 * Developer: Ricardo de Deijn
 
-# Planning
+# Sprint planning
